@@ -1,7 +1,7 @@
 {
   "total": {
     "stars": 7913,
-    "downloads": 1032640
+    "downloads": 1032656
   },
   "repos": {
     "AnotherTheme": {
@@ -18,7 +18,7 @@
     },
     "ColorBlendr": {
       "stars": 2691,
-      "downloads": 245489
+      "downloads": 245492
     },
     "ColorBlendr-Themes": {
       "stars": 12,
@@ -54,11 +54,11 @@
     },
     "GlassLayer": {
       "stars": 82,
-      "downloads": 13899
+      "downloads": 13904
     },
     "Iconify": {
       "stars": 3311,
-      "downloads": 662483
+      "downloads": 662484
     },
     "IconifyComponent": {
       "stars": 3,
@@ -114,7 +114,7 @@
     },
     "PixelLauncherEnhanced": {
       "stars": 653,
-      "downloads": 79384
+      "downloads": 79387
     },
     "Pixentia": {
       "stars": 1,
@@ -166,7 +166,7 @@
     },
     "TeleDrive": {
       "stars": 704,
-      "downloads": 25169
+      "downloads": 25171
     },
     "TelegramJoinRequestVerifier": {
       "stars": 1,
@@ -186,7 +186,7 @@
     },
     "XMorphClock": {
       "stars": 80,
-      "downloads": 5659
+      "downloads": 5661
     }
   }
 }
