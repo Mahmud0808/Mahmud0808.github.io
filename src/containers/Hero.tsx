@@ -13,10 +13,7 @@ const Hero = () => (
     </h1>
     <div className="intro-copy">
       <p className="lede">{hero.lede}</p>
-      <p className="status">
-        <span className="dot" aria-hidden="true" />
-        {hero.status}
-      </p>
+      <p className="status">{hero.status}</p>
       {hero.now && (
         <p className="now">
           <b>Now</b> <span>{hero.now}</span>

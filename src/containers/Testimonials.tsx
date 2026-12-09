@@ -7,8 +7,23 @@ import {
 } from '@/lib/content/testimonials';
 import { Review } from '@/lib/types';
 
+import ExpandableQuote from '@/components/ExpandableQuote';
 import { NewTab } from '@/components/Icons';
 import ShowMore from '@/components/ShowMore';
+
+// Reviews longer than `max` are cut to their opening, at a sentence end when
+// one falls in range, otherwise at a word boundary. "See more" reveals the rest.
+const excerpt = (text: string, cut: number, max: number) => {
+  if (text.length <= max) return null;
+  const head = text.slice(0, cut + 20);
+  const sentenceEnd = Math.max(
+    head.lastIndexOf('. '),
+    head.lastIndexOf('! '),
+    head.lastIndexOf('? ')
+  );
+  if (sentenceEnd >= cut * 0.5) return text.slice(0, sentenceEnd + 1);
+  return `${text.slice(0, text.lastIndexOf(' ', cut)).replace(/[,;:—\s]+$/, '')}…`;
+};
 
 const ReviewCard = ({
   review,
@@ -20,14 +35,21 @@ const ReviewCard = ({
   name: string;
 }) => {
   const count = reviewCounts[review.client];
+  const short = lead
+    ? excerpt(review.quote, 180, 240)
+    : excerpt(review.quote, 120, 170);
   return (
     <figure
       className={lead ? 'quote lead' : 'quote'}
       style={{ viewTransitionName: name } as React.CSSProperties}
     >
-      <blockquote>
-        <p>{review.quote}</p>
-      </blockquote>
+      {short ? (
+        <ExpandableQuote excerpt={short} full={review.quote} />
+      ) : (
+        <blockquote>
+          <p>{review.quote}</p>
+        </blockquote>
+      )}
       <figcaption className="who">
         <span className="avatar" aria-hidden="true">
           {review.client.charAt(0)}
