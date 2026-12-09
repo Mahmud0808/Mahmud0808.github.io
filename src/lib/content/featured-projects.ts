@@ -4,7 +4,7 @@ export const featuredProjects: FeaturedProject[] = [
   {
     id: 'iconify',
     name: 'Iconify',
-    figure: '500K+ downloads',
+    figure: '600K+ downloads',
     description:
       'Open-source Android theming app. Runtime Resource Overlays and Xposed hooks restyle the system UI without repacking OEM firmware, across a very fragmented set of Android ROMs.',
     img: '/images/projects/iconify.webp',

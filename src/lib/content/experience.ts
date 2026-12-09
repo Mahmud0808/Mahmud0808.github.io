@@ -2,12 +2,13 @@ import { Role } from '@/lib/types';
 
 export const roles: Role[] = [
   {
-    title: 'Senior Mobile & Web Developer',
+    title: 'Lead Software Engineer, Mobile & Web',
     org: 'Freelance developer team',
     meta: 'Remote',
     start: '2025-04',
     tasks: [
-      'Ship several production apps with a distributed team.',
+      'Shipped several production apps with a distributed team.',
+      'Own the internal web platform and app architecture end to end: frontend, backend APIs and database design.',
       'Turned existing websites into full mobile apps across different industries.',
       'Wrote 2D games from scratch, including custom physics and gameplay.',
       'Started as a junior; now own architecture, feature planning and technical direction.',
