@@ -9,7 +9,7 @@ export const githubStats: {
 
 const formatter = new Intl.NumberFormat('en', {
   notation: 'compact',
-  maximumSignificantDigits: 3,
+  maximumFractionDigits: 1,
   roundingMode: 'floor',
 });
 
@@ -19,7 +19,6 @@ const totalFormatter = new Intl.NumberFormat('en', {
   roundingMode: 'floor',
 });
 
-// Per repo: 662483 -> "662K", 3311 -> "3.31K". Rounded down.
 export const compactCount = (count: number) => formatter.format(count);
 
 const downloadsFormatter = new Intl.NumberFormat('en', {
@@ -28,11 +27,9 @@ const downloadsFormatter = new Intl.NumberFormat('en', {
   roundingMode: 'floor',
 });
 
-// Per repo downloads: 662483 -> "660K+", 245489 -> "240K+".
 export const compactDownloads = (count: number) =>
   `${downloadsFormatter.format(count)}+`;
 
-// Totals: 1032640 -> "1M+", 1180000 -> "1.1M+", 7913 -> "7.9K+".
 export const compactTotal = (count: number) =>
   `${totalFormatter.format(count)}+`;
 
