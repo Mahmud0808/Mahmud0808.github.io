@@ -1,4 +1,4 @@
 export const contact = {
-  heading: 'Get in touch',
+  heading: 'Contact',
   text: 'Email is the fastest way to reach me.',
 };

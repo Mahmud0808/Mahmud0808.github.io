@@ -2,7 +2,6 @@ import { fiverrProfile } from '@/lib/content/portfolio';
 import {
   featuredReviewCount,
   leadReview,
-  reviewCounts,
   reviews,
 } from '@/lib/content/testimonials';
 import { Review } from '@/lib/types';
@@ -34,7 +33,6 @@ const ReviewCard = ({
   lead?: boolean;
   name: string;
 }) => {
-  const count = reviewCounts[review.client];
   const short = lead
     ? excerpt(review.quote, 180, 240)
     : excerpt(review.quote, 120, 170);
@@ -58,7 +56,6 @@ const ReviewCard = ({
           <strong>{review.client}</strong>
           <small>
             {review.source} · {review.country}
-            {count > 1 && ` · ${count} reviews`}
           </small>
         </span>
       </figcaption>
@@ -77,7 +74,7 @@ const Testimonials = () => {
       aria-labelledby="testimonials-h"
     >
       <div className="section-head">
-        <h2 id="testimonials-h">What people say</h2>
+        <h2 id="testimonials-h">Client reviews</h2>
         <a href={fiverrProfile} target="_blank" rel="noopener noreferrer">
           All reviews on Fiverr <NewTab />
         </a>

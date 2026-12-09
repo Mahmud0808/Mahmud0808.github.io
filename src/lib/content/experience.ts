@@ -8,10 +8,9 @@ export const roles: Role[] = [
     start: '2025-04',
     tasks: [
       'Shipped several production apps with a distributed team.',
-      'Own the internal web platform and app architecture end to end: frontend, backend APIs and database design.',
       'Turned existing websites into full mobile apps across different industries.',
       'Wrote 2D games from scratch, including custom physics and gameplay.',
-      'Started as a junior; now own architecture, feature planning and technical direction.',
+      'Started as a junior; now own architecture and technical direction across the internal web platform and apps, from frontend to backend APIs and database design.',
     ],
   },
   {

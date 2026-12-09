@@ -31,9 +31,9 @@ export const socialLinks: SocialLink[] = [
 ];
 
 export const navLinks = [
+  { name: 'Work', id: 'work' },
   { name: 'About', id: 'about' },
   { name: 'Experience', id: 'experience' },
-  { name: 'Work', id: 'work' },
   { name: 'Contact', id: 'contact' },
 ];
 

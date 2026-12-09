@@ -50,12 +50,6 @@ export type Review = {
   quote: string;
 };
 
-export type Fact = {
-  label: string;
-  value: string;
-  abbr?: { text: string; title: string };
-};
-
 export type SocialLink = {
   name: 'GitHub' | 'LinkedIn' | 'X (Twitter)' | 'Instagram' | 'Facebook';
   href: string;

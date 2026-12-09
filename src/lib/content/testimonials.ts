@@ -84,10 +84,3 @@ export const reviews: Review[] = [
 ];
 
 export const featuredReviewCount = 4;
-
-export const reviewCounts = [leadReview, ...reviews].reduce<
-  Record<string, number>
->((counts, review) => {
-  counts[review.client] = (counts[review.client] ?? 0) + 1;
-  return counts;
-}, {});

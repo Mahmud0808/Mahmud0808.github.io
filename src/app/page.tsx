@@ -13,7 +13,6 @@ import About from '@/containers/About';
 import Contact from '@/containers/Contact';
 import Experience from '@/containers/Experience';
 import Hero from '@/containers/Hero';
-import Skills from '@/containers/Skills';
 import Testimonials from '@/containers/Testimonials';
 import Work from '@/containers/Work';
 
@@ -79,10 +78,9 @@ export default function Home() {
       <SectionNav />
       <main id="main">
         <Hero />
-        <About />
-        <Skills />
-        <Experience />
         <Work />
+        <About />
+        <Experience />
         <Testimonials />
         <Contact />
       </main>

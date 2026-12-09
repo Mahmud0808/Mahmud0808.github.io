@@ -63,7 +63,7 @@ export const viewport: Viewport = {
   colorScheme: 'dark light',
 };
 
-const themeBootstrap = `(function(){try{var d=document.documentElement,t=localStorage.getItem('theme'),h=localStorage.getItem('accent');if(t==='light')d.dataset.theme=t;if(h&&/^\\d{1,3}$/.test(h))d.style.setProperty('--h',h)}catch(e){}})()`;
+const themeBootstrap = `(function(){try{var d=document.documentElement,t=localStorage.getItem('theme');if(t==='light')d.dataset.theme=t}catch(e){}})()`;
 
 export default function RootLayout({
   children,

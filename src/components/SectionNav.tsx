@@ -11,11 +11,10 @@ import {
 import { navLinks } from '@/lib/content/portfolio';
 
 const groups: Record<string, string> = {
-  about: 'about',
-  skills: 'about',
-  experience: 'experience',
   work: 'work',
-  testimonials: 'work',
+  about: 'about',
+  experience: 'experience',
+  testimonials: 'experience',
   contact: 'contact',
 };
 
