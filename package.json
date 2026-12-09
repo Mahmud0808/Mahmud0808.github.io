@@ -2,9 +2,9 @@
   "private": true,
   "scripts": {
     "assets": "node scripts/resize-images.mjs && node scripts/inline-font.mjs",
-    "predev": "node scripts/resize-images.mjs && node scripts/inline-font.mjs",
+    "predev": "node scripts/resize-images.mjs && node scripts/inline-font.mjs && node scripts/fetch-github-stats.mjs",
     "dev": "next dev",
-    "prebuild": "node scripts/resize-images.mjs && node scripts/inline-font.mjs",
+    "prebuild": "node scripts/resize-images.mjs && node scripts/inline-font.mjs && node scripts/fetch-github-stats.mjs",
     "build": "next build",
     "start": "next start",
     "analyze": "cross-env ANALYZE=true next build",

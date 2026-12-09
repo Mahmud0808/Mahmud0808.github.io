@@ -567,6 +567,7 @@ section {
   box-shadow:
     0 1px 0 var(--rule),
     0 24px 48px -30px var(--shadow);
+  transition: rotate 0.4s var(--ease-out);
 }
 
 .portrait-img {
@@ -590,9 +591,48 @@ section {
   opacity: 0;
 }
 
+.portrait-img::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--accent);
+  mix-blend-mode: color;
+  opacity: 0;
+  transition: opacity 0.4s var(--ease-out);
+  pointer-events: none;
+}
+
 .about {
   display: grid;
   gap: 2.5rem;
+}
+
+.toolbox {
+  display: grid;
+  align-content: start;
+  margin: 0;
+}
+
+.toolbox div {
+  display: grid;
+  gap: 0.3rem;
+  padding-block: 1rem;
+  border-top: 1px solid var(--rule);
+}
+
+.toolbox div:last-child {
+  border-bottom: 1px solid var(--rule);
+}
+
+.toolbox dt {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--ink-2);
+}
+
+.toolbox dd {
+  margin: 0;
+  line-height: 1.55;
 }
 
 .prose {
@@ -1100,10 +1140,28 @@ section {
   .intro .portrait {
     justify-self: end;
     width: min(100%, 17rem);
+    rotate: 2.5deg;
+  }
+
+  .intro .portrait:hover {
+    rotate: 0.5deg;
   }
 }
 
 @media (min-width: 52rem) and (hover: hover) {
+  .portrait-img::after {
+    opacity: 0.08;
+  }
+
+  .portrait:hover .portrait-img::after {
+    opacity: 0;
+  }
+
+  .about {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 22rem);
+    gap: 4rem;
+  }
+
   .timeline > li {
     grid-template-columns: 11rem minmax(0, 1fr);
   }
@@ -1308,6 +1366,7 @@ section {
     padding: 0;
     border: 0;
     box-shadow: none;
+    rotate: 0deg;
   }
 
   .name {

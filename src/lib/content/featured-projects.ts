@@ -4,7 +4,6 @@ export const featuredProjects: FeaturedProject[] = [
   {
     id: 'iconify',
     name: 'Iconify',
-    figure: '600K+ downloads',
     description:
       'Open-source Android theming app. Runtime Resource Overlays and Xposed hooks restyle the system UI without repacking OEM firmware, across a very fragmented set of Android ROMs.',
     img: '/images/projects/iconify.webp',
@@ -14,7 +13,6 @@ export const featuredProjects: FeaturedProject[] = [
   {
     id: 'colorblendr',
     name: 'ColorBlendr',
-    figure: '200K+ downloads',
     description:
       'Material You colour control for Android 12 and up. Drives the system theming engine over AIDL through a privileged service, so palette changes apply live without a reboot.',
     img: '/images/projects/colorblendr.webp',

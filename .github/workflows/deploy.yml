@@ -3,10 +3,15 @@ name: GitHub Pages deploy
 on:
   push:
     branches: [main]
+  schedule:
+    - cron: '0 3 * * 1'
+  workflow_dispatch:
 
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
 
     steps:
       - name: Checkout 🛎️
@@ -15,7 +20,7 @@ jobs:
       - name: Use Node.js 24.x
         uses: actions/setup-node@v7.0.0
         with:
-          node-version: "24.x"
+          node-version: '24.x'
           cache: yarn
 
       - name: Installing my packages
@@ -31,6 +36,8 @@ jobs:
 
       - name: Build my App
         run: yarn build && touch ./out/.nojekyll
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Check quality with Lighthouse
         run: npx --yes @lhci/cli@0.15.1 autorun
@@ -41,3 +48,13 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
           branch: public
           folder: out
+
+      - name: Commit refreshed GitHub stats
+        run: |
+          git diff --quiet -- src/lib/content/github-stats.json && exit 0
+          git config user.name "DrDisagree"
+          git config user.email "29881338+Mahmud0808@users.noreply.github.com"
+          git add src/lib/content/github-stats.json
+          git commit -m "Update GitHub stats"
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"

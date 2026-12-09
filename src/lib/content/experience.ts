@@ -10,7 +10,7 @@ export const roles: Role[] = [
       'Shipped several production apps with a distributed team.',
       'Turned existing websites into full mobile apps across different industries.',
       'Wrote 2D games from scratch, including custom physics and gameplay.',
-      'Started as a junior; now own architecture and technical direction across the internal web platform and apps, from frontend to backend APIs and database design.',
+      'Joined as a junior. Now I own the architecture and technical direction for our apps and internal web platform, front end to database.',
     ],
   },
   {

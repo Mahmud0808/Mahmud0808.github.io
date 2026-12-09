@@ -1,8 +1,8 @@
 export const about = {
   paragraphs: [
-    'I’ve been building for mobile since 2022, mostly native Android in Kotlin, Java and Jetpack Compose. For cross-platform work I use Compose Multiplatform, plus Flutter and React Native when a project calls for them. I care about clean architecture that stays easy to maintain as an app grows.',
-    'On the web I build full-stack products with Next.js, React and Node.js, from the interface down to APIs, authentication and data. AI tooling (coding agents, CLI tools and LLM workflows) is part of my everyday engineering.',
-    'Before all of that came years of competitive programming and open source. I still maintain my own projects, contribute to other people’s, and take on contract work for long-term clients.',
+    'I started out solving competitive programming problems, then began building Android apps in 2022. My first ones were theming tools in Java, and one of them, Iconify, grew to {Iconify.downloads} downloads.',
+    'I switched to Kotlin along the way. Now I build client apps too, natively or with Compose Multiplatform, Flutter or React Native when a project has to run everywhere. On the web I handle the whole thing, front end to database.',
+    'I still maintain my own open-source projects alongside client work.',
   ],
 };
 

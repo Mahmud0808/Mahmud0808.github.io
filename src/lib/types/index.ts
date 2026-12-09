@@ -21,7 +21,6 @@ export type Project = {
 export type FeaturedProject = {
   id: string;
   name: string;
-  figure: string;
   description: string;
   img: string;
   stack: string[];
