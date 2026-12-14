@@ -1,7 +1,7 @@
 {
   "total": {
-    "stars": 7913,
-    "downloads": 1032658
+    "stars": 8075,
+    "downloads": 1046459
   },
   "repos": {
     "AnotherTheme": {
@@ -17,8 +17,8 @@
       "downloads": 0
     },
     "ColorBlendr": {
-      "stars": 2691,
-      "downloads": 245492
+      "stars": 2704,
+      "downloads": 247922
     },
     "ColorBlendr-Themes": {
       "stars": 12,
@@ -53,12 +53,12 @@
       "downloads": 0
     },
     "GlassLayer": {
-      "stars": 82,
-      "downloads": 13905
+      "stars": 89,
+      "downloads": 16384
     },
     "Iconify": {
-      "stars": 3311,
-      "downloads": 662484
+      "stars": 3316,
+      "downloads": 665999
     },
     "IconifyComponent": {
       "stars": 3,
@@ -113,8 +113,8 @@
       "downloads": 0
     },
     "PixelLauncherEnhanced": {
-      "stars": 653,
-      "downloads": 79387
+      "stars": 660,
+      "downloads": 80689
     },
     "Pixentia": {
       "stars": 1,
@@ -126,7 +126,7 @@
     },
     "PXIconPack": {
       "stars": 19,
-      "downloads": 501
+      "downloads": 503
     },
     "QuantaBank": {
       "stars": 0,
@@ -165,8 +165,8 @@
       "downloads": 0
     },
     "TeleDrive": {
-      "stars": 704,
-      "downloads": 25172
+      "stars": 832,
+      "downloads": 28447
     },
     "TelegramJoinRequestVerifier": {
       "stars": 1,
@@ -185,8 +185,8 @@
       "downloads": 0
     },
     "XMorphClock": {
-      "stars": 80,
-      "downloads": 5661
+      "stars": 82,
+      "downloads": 6459
     }
   }
 }
