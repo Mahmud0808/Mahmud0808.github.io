@@ -1,7 +1,7 @@
 {
   "total": {
-    "stars": 8075,
-    "downloads": 1046459
+    "stars": 8533,
+    "downloads": 1071006
   },
   "repos": {
     "AnotherTheme": {
@@ -17,8 +17,8 @@
       "downloads": 0
     },
     "ColorBlendr": {
-      "stars": 2704,
-      "downloads": 247922
+      "stars": 2725,
+      "downloads": 251161
     },
     "ColorBlendr-Themes": {
       "stars": 12,
@@ -53,12 +53,12 @@
       "downloads": 0
     },
     "GlassLayer": {
-      "stars": 89,
-      "downloads": 16384
+      "stars": 97,
+      "downloads": 19824
     },
     "Iconify": {
-      "stars": 3316,
-      "downloads": 665999
+      "stars": 3332,
+      "downloads": 670745
     },
     "IconifyComponent": {
       "stars": 3,
@@ -113,8 +113,8 @@
       "downloads": 0
     },
     "PixelLauncherEnhanced": {
-      "stars": 660,
-      "downloads": 80689
+      "stars": 668,
+      "downloads": 82225
     },
     "Pixentia": {
       "stars": 1,
@@ -126,7 +126,7 @@
     },
     "PXIconPack": {
       "stars": 19,
-      "downloads": 503
+      "downloads": 504
     },
     "QuantaBank": {
       "stars": 0,
@@ -145,7 +145,7 @@
       "downloads": 0
     },
     "RFIDAttendance": {
-      "stars": 2,
+      "stars": 3,
       "downloads": 0
     },
     "Rushly": {
@@ -153,7 +153,7 @@
       "downloads": 0
     },
     "Ryda": {
-      "stars": 2,
+      "stars": 3,
       "downloads": 0
     },
     "SheGuard": {
@@ -165,8 +165,8 @@
       "downloads": 0
     },
     "TeleDrive": {
-      "stars": 832,
-      "downloads": 28447
+      "stars": 1234,
+      "downloads": 38829
     },
     "TelegramJoinRequestVerifier": {
       "stars": 1,
@@ -185,8 +185,8 @@
       "downloads": 0
     },
     "XMorphClock": {
-      "stars": 82,
-      "downloads": 6459
+      "stars": 83,
+      "downloads": 7662
     }
   }
 }
