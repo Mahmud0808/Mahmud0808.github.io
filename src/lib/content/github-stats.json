@@ -1,7 +1,7 @@
 {
   "total": {
-    "stars": 8533,
-    "downloads": 1071006
+    "stars": 8769,
+    "downloads": 1092651
   },
   "repos": {
     "AnotherTheme": {
@@ -17,8 +17,8 @@
       "downloads": 0
     },
     "ColorBlendr": {
-      "stars": 2725,
-      "downloads": 251161
+      "stars": 2744,
+      "downloads": 254545
     },
     "ColorBlendr-Themes": {
       "stars": 12,
@@ -53,12 +53,12 @@
       "downloads": 0
     },
     "GlassLayer": {
-      "stars": 97,
-      "downloads": 19824
+      "stars": 106,
+      "downloads": 22623
     },
     "Iconify": {
-      "stars": 3332,
-      "downloads": 670745
+      "stars": 3340,
+      "downloads": 675211
     },
     "IconifyComponent": {
       "stars": 3,
@@ -113,8 +113,8 @@
       "downloads": 0
     },
     "PixelLauncherEnhanced": {
-      "stars": 668,
-      "downloads": 82225
+      "stars": 673,
+      "downloads": 83921
     },
     "Pixentia": {
       "stars": 1,
@@ -126,7 +126,7 @@
     },
     "PXIconPack": {
       "stars": 19,
-      "downloads": 504
+      "downloads": 508
     },
     "QuantaBank": {
       "stars": 0,
@@ -141,7 +141,7 @@
       "downloads": 0
     },
     "ResumeAI": {
-      "stars": 147,
+      "stars": 148,
       "downloads": 0
     },
     "RFIDAttendance": {
@@ -165,8 +165,8 @@
       "downloads": 0
     },
     "TeleDrive": {
-      "stars": 1234,
-      "downloads": 38829
+      "stars": 1421,
+      "downloads": 46823
     },
     "TelegramJoinRequestVerifier": {
       "stars": 1,
@@ -185,8 +185,8 @@
       "downloads": 0
     },
     "XMorphClock": {
-      "stars": 83,
-      "downloads": 7662
+      "stars": 90,
+      "downloads": 8964
     }
   }
 }
