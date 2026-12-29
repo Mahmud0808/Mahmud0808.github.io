@@ -15,19 +15,6 @@ export const projects: Project[] = [
     ],
   },
   {
-    id: 'teledrive',
-    name: 'TeleDrive',
-    description:
-      'Turns a private Telegram channel on your own account into a drive, with no server in between. Files are sealed with AES-256-GCM before they leave the device, and a wiped phone rebuilds the whole tree from the message captions. Runs on Android, Windows, Linux and macOS.',
-    year: 2026,
-    img: '/images/projects/teledrive.webp',
-    platform: 'mobile',
-    stack: ['Kotlin', 'Compose Multiplatform', 'TDLib', 'AES-256-GCM'],
-    links: [
-      { kind: 'github', href: 'https://github.com/Mahmud0808/TeleDrive' },
-    ],
-  },
-  {
     id: 'depthly',
     name: 'Depthly',
     description:
