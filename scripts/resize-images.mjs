@@ -72,7 +72,7 @@ const run = async () => {
               width: Math.min(target, width),
               withoutEnlargement: true,
             })
-            .webp({ quality: 78, effort: 5 })
+            .webp({ quality: 84, effort: 6, smartSubsample: true })
             .toFile(out);
           written += 1;
         })
