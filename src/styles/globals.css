@@ -816,6 +816,23 @@ section {
 .gallery {
   display: grid;
   gap: 1.5rem;
+  margin-top: clamp(2.5rem, 6vw, 5rem);
+}
+
+.gallery-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem 2rem;
+}
+
+.gallery-head h3 {
+  font-family: var(--display);
+  font-size: clamp(2rem, 3.4vw, 2.75rem);
+  font-weight: 800;
+  text-transform: uppercase;
+  line-height: 0.9;
 }
 
 .filters {
@@ -1224,7 +1241,8 @@ section {
   }
 
   .feature {
-    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2.5rem;
   }
 
   .feature:nth-child(even) .shot {

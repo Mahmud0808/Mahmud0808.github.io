@@ -37,20 +37,23 @@ const ProjectGallery = ({ projects }: { projects: Project[] }) => {
 
   return (
     <div className="gallery">
-      <div className="filters" role="group" aria-label="Filter projects">
-        {filters
-          .filter(({ value }) => count(value) > 0)
-          .map(({ value, label }) => (
-            <button
-              key={value}
-              type="button"
-              className="btn"
-              aria-pressed={filter === value}
-              onClick={() => withTransition(() => setFilter(value))}
-            >
-              {label} {count(value)}
-            </button>
-          ))}
+      <div className="gallery-head">
+        <h3>More projects</h3>
+        <div className="filters" role="group" aria-label="Filter projects">
+          {filters
+            .filter(({ value }) => count(value) > 0)
+            .map(({ value, label }) => (
+              <button
+                key={value}
+                type="button"
+                className="btn"
+                aria-pressed={filter === value}
+                onClick={() => withTransition(() => setFilter(value))}
+              >
+                {label} {count(value)}
+              </button>
+            ))}
+        </div>
       </div>
       <ul className="projects" id="project-list" aria-live="polite">
         {projects.map((project) => (

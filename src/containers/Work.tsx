@@ -46,7 +46,7 @@ const Work = () => {
                   alt=""
                   width={1200}
                   height={675}
-                  sizes="(min-width: 80rem) 680px, (min-width: 52rem) 55vw, 100vw"
+                  sizes="(min-width: 80rem) 592px, (min-width: 52rem) 47vw, 100vw"
                 />
               </a>
               <div className="feature-body">
