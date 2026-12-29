@@ -16,7 +16,7 @@ export const featuredProjects: FeaturedProject[] = [
     id: 'iconify',
     name: 'Iconify',
     description:
-      'Open-source Android theming app. Runtime Resource Overlays and Xposed hooks restyle the system UI without repacking OEM firmware, across a very fragmented set of Android ROMs.',
+      "An open-source theming app for Android. It restyles the system UI with Runtime Resource Overlays and Xposed hooks, so there's no OEM firmware to repack, and it works across a lot of very different ROMs.",
     img: '/images/projects/iconify.webp',
     stack: ['Kotlin', 'Java', 'RRO', 'Shell'],
     links: [{ kind: 'github', href: 'https://github.com/Mahmud0808/Iconify' }],
@@ -25,7 +25,7 @@ export const featuredProjects: FeaturedProject[] = [
     id: 'colorblendr',
     name: 'ColorBlendr',
     description:
-      'Material You colour control for Android 12 and up. Drives the system theming engine over AIDL through a privileged service, so palette changes apply live without a reboot.',
+      'Lets you control Material You colours on Android 12 and up. It talks to the system theming engine over AIDL through a privileged service, so a new palette applies live without a reboot.',
     img: '/images/projects/colorblendr.webp',
     stack: ['Kotlin', 'AIDL', 'Material You'],
     links: [

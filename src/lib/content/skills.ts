@@ -19,7 +19,7 @@ export const disciplines: Discipline[] = [
   {
     title: 'Full-stack web',
     description:
-      'Next.js, React and Tailwind on the front; Node.js, Express or Spring Boot behind them, with MongoDB, MySQL or Supabase. Auth and real-time features included.',
+      'Next.js, React and Tailwind on the front end, and Node.js, Express or Spring Boot on the back end with MongoDB, MySQL or Supabase. That includes auth and real-time features.',
     stack: [
       'TypeScript',
       'Next.js',
@@ -33,7 +33,7 @@ export const disciplines: Discipline[] = [
   {
     title: 'UI and UX design',
     description:
-      'Interfaces, design systems and style guides in Figma, carried through to the shipped app with the details intact.',
+      'Interfaces, design systems and style guides in Figma, which I then build into the shipped app.',
     stack: ['Figma', 'Illustrator', 'Photoshop'],
   },
 ];

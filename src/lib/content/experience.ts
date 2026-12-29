@@ -8,9 +8,9 @@ export const roles: Role[] = [
     start: '2025-04',
     tasks: [
       'Shipped several production apps with a distributed team.',
-      'Turned existing websites into full mobile apps across different industries.',
+      'Turned existing websites into full mobile apps for different industries.',
       'Wrote 2D games from scratch, including custom physics and gameplay.',
-      'Joined as a junior. Now I own the architecture and technical direction for our apps and internal web platform, front end to database.',
+      'Joined as a junior and now own the architecture and technical direction for our apps and internal web platform, from front end to database.',
     ],
   },
   {
@@ -20,7 +20,7 @@ export const roles: Role[] = [
     meta: 'Self-employed',
     start: '2025-03',
     tasks: [
-      'Built a vehicle catalogue app for a popular combat game: 10K+ downloads, 200+ five-star ratings.',
+      'Built a vehicle catalogue app for a popular combat game. It has 10K+ downloads and 200+ five-star ratings.',
       'Developed a job portal with Spring Boot, Firebase and PostgreSQL.',
       'Made a family networking app with an interactive family tree and private sharing.',
     ],
@@ -33,7 +33,7 @@ export const roles: Role[] = [
     start: '2023-04',
     tasks: [
       'Migrated MRT Buddy, the Dhaka MRT Pass companion app, from Material Design 2 to 3 with dynamic colour.',
-      'Fix bugs, add features and review code across open-source projects.',
+      'Fixed bugs, added features and reviewed code across open-source projects.',
     ],
   },
 ];

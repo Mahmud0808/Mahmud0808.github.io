@@ -76,7 +76,7 @@ const Testimonials = () => {
       <div className="section-head">
         <h2 id="testimonials-h">Client reviews</h2>
         <a href={fiverrProfile} target="_blank" rel="noopener noreferrer">
-          All reviews on Fiverr <NewTab />
+          All reviews <NewTab />
         </a>
       </div>
       <div className="words">

@@ -14,7 +14,7 @@ export const siteUrl = 'https://mahmud0808.github.io';
 export const seo = {
   title: 'Mahmudul Hasan Khan | Portfolio',
   description:
-    'Mahmudul Hasan Khan (DrDisagree) is a software engineer in Dhaka building Android apps with over a million downloads and full-stack web products.',
+    'Mahmudul Hasan Khan (DrDisagree) is a software engineer in Dhaka building apps with over a million downloads and full-stack web products.',
   alternateNames: ['Mahmud', 'DrDisagree', 'Mahmud0808'],
 };
 
