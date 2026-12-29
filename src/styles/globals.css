@@ -62,6 +62,7 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 4rem;
   -webkit-text-size-adjust: 100%;
   scrollbar-color: var(--accent) var(--paper);
   accent-color: var(--accent);
@@ -237,7 +238,13 @@ a:hover .ext {
 .masthead nav ul {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.25rem 1.25rem;
+  gap: 0.25rem 1.75rem;
+  font-family: var(--display);
+  font-size: 1.25rem;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
 }
 
 .masthead nav a {
@@ -264,7 +271,7 @@ a:hover .ext {
   place-items: center;
   width: 2.75rem;
   height: 2.75rem;
-  border-radius: 50%;
+  border-radius: var(--radius);
   border: 1px solid var(--rule);
   background: transparent;
   color: var(--ink);
@@ -280,78 +287,88 @@ a:hover .ext {
   height: 1.05rem;
 }
 
-.pill {
+.dock {
   position: fixed;
-  top: calc(12px + env(safe-area-inset-top, 0px));
-  left: 50%;
-  translate: -50% 0;
+  inset: 0 0 auto;
   z-index: 20;
-  display: flex;
-  gap: 0.15rem;
-  padding: 0.3rem;
-  border-radius: 999px;
-  max-width: calc(100vw - 24px);
+  padding-top: env(safe-area-inset-top, 0px);
   background: var(--paper);
-  border: 1px solid var(--rule);
-  font-size: 0.875rem;
-  box-shadow: 0 10px 30px -18px var(--shadow);
+  border-bottom: 1px solid var(--rule);
+  font-family: var(--display);
+  font-size: 1.25rem;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  white-space: nowrap;
   transition:
     transform 0.35s var(--ease-out),
     opacity 0.2s var(--ease-out);
 }
 
-.pill[data-state='hidden'] {
-  transform: translateY(calc(-100% - 24px));
+.dock[data-state='hidden'] {
+  transform: translateY(-100%);
   opacity: 0;
   pointer-events: none;
 }
 
-.pill a {
+.dock-inner {
+  display: flex;
+  align-items: stretch;
+  justify-content: space-between;
+  gap: 1rem;
+  max-width: var(--page);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.dock a {
   display: inline-flex;
   align-items: center;
-  min-height: 2.5rem;
-  padding-inline: 0.9rem;
-  border-radius: 999px;
+  min-height: 3.25rem;
   text-decoration: none;
-  color: var(--ink-2);
-  white-space: nowrap;
 }
 
-.pill a:hover {
+.dock-name {
+  gap: 0.25em;
   color: var(--ink);
 }
 
-.pill a[aria-current='true'] {
-  color: var(--ink);
+.dock-name span {
+  color: var(--accent);
 }
 
-.pill a {
+.dock-links {
+  display: flex;
+  gap: 1.75rem;
+}
+
+.dock-links a {
   position: relative;
-  z-index: 1;
+  color: var(--ink-2);
 }
 
-.pill-indicator {
+.dock-links a:hover,
+.dock-links a[aria-current='true'] {
+  color: var(--ink);
+}
+
+.dock-links a::after {
+  content: '';
   position: absolute;
-  top: 0.3rem;
-  bottom: 0.3rem;
-  left: 0;
-  width: var(--w);
-  translate: var(--x) 0;
-  border-radius: 999px;
-  background: var(--accent-soft);
-  opacity: 0;
-  transition:
-    translate 0.35s var(--ease-out),
-    width 0.35s var(--ease-out),
-    opacity 0.2s var(--ease-out);
+  inset: auto 0 -1px;
+  height: 3px;
+  background: var(--accent);
+  transform: scaleX(0);
+  transition: transform 0.35s var(--ease-out);
 }
 
-.pill-indicator[data-active='true'] {
-  opacity: 1;
+.dock-links a[aria-current='true']::after {
+  transform: scaleX(1);
 }
 
 section {
-  scroll-margin-top: 5rem;
+  scroll-margin-top: 1rem;
 }
 
 .sections-ready .section {
@@ -1183,13 +1200,51 @@ section {
   }
 }
 
-@media (max-width: 26rem) {
-  .pill {
-    font-size: 0.8125rem;
+@media (max-width: 40rem) {
+  .dock,
+  .masthead nav ul {
+    font-size: 1.125rem;
   }
 
-  .pill a {
-    padding-inline: 0.6rem;
+  .masthead {
+    column-gap: 0.75rem;
+  }
+
+  .masthead nav ul {
+    column-gap: 1rem;
+  }
+
+  .dock-links {
+    flex: 1;
+    justify-content: space-between;
+    gap: 0;
+  }
+
+  .dock .dock-name {
+    display: none;
+  }
+}
+
+@media (max-width: 30rem) {
+  .masthead {
+    flex-wrap: nowrap;
+    column-gap: 0.5rem;
+  }
+
+  .masthead nav {
+    flex: 0 1 19rem;
+  }
+
+  .masthead nav ul {
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    column-gap: 0;
+    font-size: clamp(0.9375rem, 4.1vw, 1.0625rem);
+  }
+
+  .masthead .mode {
+    margin-right: -0.85rem;
+    border-color: transparent;
   }
 }
 
@@ -1255,7 +1310,7 @@ section {
 }
 
 /* Own snapshot layer, kept above named cards so it never blinks out mid-transition. */
-.pill {
+.dock {
   view-transition-name: section-nav;
 }
 
@@ -1277,7 +1332,7 @@ section {
   }
 
   .portrait,
-  .pill-indicator {
+  .dock-links a::after {
     transition: none;
   }
 
@@ -1310,7 +1365,7 @@ section {
     line-height: 1.45;
   }
 
-  .pill,
+  .dock,
   .controls,
   .skip,
   .more-toggle,
