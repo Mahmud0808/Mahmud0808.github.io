@@ -1210,7 +1210,9 @@ section {
   .portrait:hover .portrait-img::after {
     opacity: 0;
   }
+}
 
+@media (min-width: 52rem) {
   .about {
     grid-template-columns: minmax(0, 1fr) minmax(0, 22rem);
     gap: 4rem;
