@@ -186,7 +186,7 @@ export const projects: Project[] = [
     year: 2025,
     img: '/images/projects/mind-track.webp',
     platform: 'mobile',
-    stack: ['Kotlin', 'MySQL'],
+    stack: ['Kotlin', 'Jetpack Compose', 'Room'],
     links: [],
   },
   {
