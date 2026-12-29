@@ -2,6 +2,29 @@ import { Project } from '@/lib/types';
 
 export const projects: Project[] = [
   {
+    id: 'moncare',
+    name: 'MonCare',
+    description:
+      'Social app for sharing how you feel, with a live group room, voice calls and riddles to play with friends. Comes with its own backend and admin panel.',
+    year: 2026,
+    img: '/images/projects/moncare.webp',
+    platform: 'mobile',
+    stack: [
+      'Flutter',
+      'TypeScript',
+      'Node.js',
+      'MongoDB',
+      'WebSocket',
+      'React',
+    ],
+    links: [
+      {
+        kind: 'playstore',
+        href: 'https://play.google.com/store/apps/details?id=com.mon_care',
+      },
+    ],
+  },
+  {
     id: 'xmorph-clock',
     name: 'XMorph Clock',
     description:
