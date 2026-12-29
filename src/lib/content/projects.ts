@@ -28,7 +28,7 @@ export const projects: Project[] = [
     id: 'xmorph-clock',
     name: 'XMorph Clock',
     description:
-      'Xposed module that swaps the stock Pixel lockscreen clock for animated faces you build yourself. Digits morph every minute, and weather, widgets and photos can sit anywhere on the lockscreen.',
+      'Replaces the Pixel lockscreen clock with animated faces you build yourself. Add weather, widgets and photos anywhere on the lockscreen.',
     year: 2026,
     img: '/images/projects/xmorph-clock.webp',
     platform: 'mobile',
@@ -41,7 +41,7 @@ export const projects: Project[] = [
     id: 'depthly',
     name: 'Depthly',
     description:
-      'Live wallpaper that puts the depth effect on Android. The subject is cut out of your photo on the device itself, then the clock is composited behind it, so the person overlaps the numbers.',
+      'Live wallpaper with a depth effect. It cuts the subject out of your photo on the device and draws the clock behind them.',
     year: 2026,
     img: '/images/projects/depthly.webp',
     platform: 'mobile',
@@ -57,7 +57,7 @@ export const projects: Project[] = [
     id: 'thestral-vault',
     name: 'Thestral Vault',
     description:
-      'Royalty ledger for a figure studio. Artists and character owners type a four-digit ID to see what they are owed, admins log prints and settle balances, and every payment can be reversed without losing the trail behind it.',
+      "Royalty ledger for a figure studio. Artists type a four-digit ID to see what they're owed, and admins log prints and settle balances.",
     year: 2026,
     img: '/images/projects/thestral-vault.webp',
     platform: 'web',
@@ -68,7 +68,7 @@ export const projects: Project[] = [
     id: 'dev-cleaner',
     name: 'Dev Cleaner',
     description:
-      'Desktop app that clears build output, caches and dependency folders off your disk. A folder is only ever listed when a project marker file sits above it, so nothing outside a real project is a candidate, and nothing is deleted until you check it.',
+      'Desktop app that frees up disk space by clearing build output, caches and dependency folders. Nothing is deleted until you check it.',
     year: 2026,
     img: '/images/projects/devcleaner.webp',
     platform: 'other',
@@ -81,7 +81,7 @@ export const projects: Project[] = [
     id: 'fuel-me',
     name: 'Fuel Me',
     description:
-      'A one-page donation site built like a street poster: wood-type headlines, taxi-yellow bands, wheat-pasted payment strips. Every payment method comes from one typed config file and gets a copy button and a QR code generated in the browser.',
+      'A one-page donation site that looks like a street poster. Every payment method gets a copy button and a QR code.',
     year: 2026,
     img: '/images/projects/fuelme.webp',
     platform: 'web',
@@ -95,7 +95,7 @@ export const projects: Project[] = [
     id: 'nova-store-launch',
     name: 'Nova Store Launch',
     description:
-      'Multi-tenant SaaS for building storefronts: sign up, lay out a shop in a drag-and-drop editor, and take payments locally or internationally. Free sites live on a subpath, paid plans get a domain of their own.',
+      'SaaS for building online stores. Lay out a shop in a drag-and-drop editor and take local or international payments.',
     year: 2026,
     img: '/images/projects/nova-store-launch.webp',
     platform: 'web',
@@ -113,7 +113,7 @@ export const projects: Project[] = [
     id: 'colorblendr-themes',
     name: 'ColorBlendr Themes',
     description:
-      "Community theme registry for ColorBlendr. Themes are plain JSON validated by CI and served to the app over a CDN, with a Cloudflare Worker handling votes and holding in-app submissions in a review queue until they're approved.",
+      'Community theme registry for ColorBlendr. People submit and vote on themes, and each one is reviewed before it reaches the app.',
     year: 2026,
     img: '/images/projects/colorblendr-themes.webp',
     platform: 'web',
@@ -133,7 +133,7 @@ export const projects: Project[] = [
     id: 'mahmud-homoeo-hall',
     name: 'Mahmud Homoeo Hall',
     description:
-      'Clinic management app for a homoeopathy practice: the daily book, expenses, suppliers, employees, and the stats built on top of them. Runs offline against a Room database, syncs when there is signal, and backs up to Google Drive.',
+      "Clinic management app for a homoeopathy practice. It keeps the daily book, expenses and staff, works offline and syncs when there's signal.",
     year: 2026,
     img: '/images/projects/mahmud-homoeo-hall.webp',
     platform: 'mobile',
@@ -144,7 +144,7 @@ export const projects: Project[] = [
     id: 'appwise',
     name: 'Appwise',
     description:
-      "Shows how much you actually use each installed app, so you can tell what's worth keeping from what's quietly costing you storage and subscription money. Usage data stays on the device.",
+      'Shows how much you use each installed app, so you can see which ones are worth keeping. Usage data stays on the device.',
     year: 2026,
     img: '/images/projects/appwise.webp',
     platform: 'mobile',
@@ -160,7 +160,7 @@ export const projects: Project[] = [
     id: 'lammah',
     name: 'Lammah',
     description:
-      'Browse events happening nearby, host your own, and see who else is going. Friend suggestions, notifications and profiles keep the people you meet after the event ends.',
+      'Find events nearby, host your own and see who else is going, then stay in touch with people afterwards.',
     year: 2025,
     img: '/images/projects/lammah.webp',
     platform: 'mobile',
@@ -171,7 +171,7 @@ export const projects: Project[] = [
     id: 'family-arbore',
     name: 'Family Arbore',
     description:
-      'A social platform scoped to one family: an interactive family tree, one-to-one and group chat, and controls over who gets added to which branch.',
+      'A private social app for families. Join more than one, each with its own posts, chat, calls and family tree.',
     year: 2025,
     img: '/images/projects/family-arbore.webp',
     platform: 'mobile',
@@ -184,7 +184,7 @@ export const projects: Project[] = [
     id: 'mind-track',
     name: 'Mind Track',
     description:
-      'Task tracker with categories, priorities, nested subtasks and reminder notifications. Kotlin on the front, MySQL behind it.',
+      'Task tracker with categories, priorities, nested subtasks and reminders.',
     year: 2025,
     img: '/images/projects/mind-track.webp',
     platform: 'mobile',
@@ -197,7 +197,7 @@ export const projects: Project[] = [
     id: 'led-display',
     name: 'LED Display',
     description:
-      "Digital signage controller for LED screens. Holds a WebSocket connection to a Node.js server, pulls down video URLs as they're pushed, and plays them on cue.",
+      'Digital signage controller for LED screens. It downloads videos as a server pushes their links and plays them on cue.',
     year: 2025,
     img: '/images/projects/digital-signage.webp',
     platform: 'mobile',
@@ -213,7 +213,7 @@ export const projects: Project[] = [
     id: 'careerpath-plus',
     name: 'CareerPath+',
     description:
-      'A job portal in two halves: a Spring Boot API over PostgreSQL, and a Java Android client for searching listings, applying, and reaching employers.',
+      'A job portal where people search listings, apply and contact employers from an Android app, backed by a Spring Boot API.',
     year: 2025,
     img: '/images/projects/career-path-plus.webp',
     platform: 'mobile',
@@ -226,7 +226,7 @@ export const projects: Project[] = [
     id: 'ryda',
     name: 'Ryda',
     description:
-      'Ride-hailing app built in React Native. Clerk handles sign-in, Google Maps handles live routing, Stripe handles the fare.',
+      'Ride-hailing app in React Native, with live routing on Google Maps and payments through Stripe.',
     year: 2025,
     img: '/images/projects/ryda.webp',
     platform: 'mobile',
@@ -244,7 +244,7 @@ export const projects: Project[] = [
     id: 'pixellauncher-enhanced',
     name: 'PixelLauncher Enhanced',
     description:
-      "Xposed module that patches the Pixel Launcher at runtime to add customisation the stock app doesn't offer.",
+      "Xposed module that adds customisation options the stock Pixel Launcher doesn't have.",
     year: 2025,
     img: '/images/projects/plenhanced.webp',
     platform: 'mobile',
@@ -260,7 +260,7 @@ export const projects: Project[] = [
     id: 'truck-orbit',
     name: 'Truck Orbit',
     description:
-      'Fleet tracker for owners running more than one truck. Live GPS position for every vehicle, plus driver accounts you create and manage from the same app.',
+      'Fleet tracker that shows the live GPS position of every truck you own. Driver accounts are managed in the same app.',
     year: 2025,
     img: '/images/projects/truck-orbit.webp',
     platform: 'mobile',
@@ -273,7 +273,7 @@ export const projects: Project[] = [
     id: 'exam-timer',
     name: 'Exam Timer',
     description:
-      "Exam timer for the browser. It keeps counting through a refresh or a closed tab, so an interruption mid-exam doesn't cost anyone their time.",
+      'Exam timer for the browser. It keeps counting if you refresh or close the tab.',
     year: 2024,
     img: '/images/projects/exam-timer.webp',
     platform: 'web',
@@ -287,7 +287,7 @@ export const projects: Project[] = [
     id: 'breakdown-assistance',
     name: 'Breakdown Assistance',
     description:
-      'Roadside help for drivers: request vehicle servicing, share your location with whoever is coming out, and read the whole app in either of two languages.',
+      'Roadside help for drivers. Request vehicle servicing and share your location with whoever is coming out.',
     year: 2024,
     img: '/images/projects/breakdown-assistance.webp',
     platform: 'mobile',
@@ -303,7 +303,7 @@ export const projects: Project[] = [
     id: 'nexutalk',
     name: 'NexuTalk',
     description:
-      'Real-time chat with one-to-one and group conversations, image sharing, online presence and a light/dark theme. Pusher carries the live updates.',
+      'Real-time chat app with one-to-one and group conversations, image sharing and online status.',
     year: 2024,
     img: '/images/projects/nexutalk.webp',
     platform: 'web',
@@ -324,7 +324,7 @@ export const projects: Project[] = [
     id: 'mernauth',
     name: 'MernAuth',
     description:
-      'Starter template for MERN auth: JWT issued into cookies, Redux Toolkit holding the session, and the sign-up and login flows already wired up.',
+      'Starter template for MERN auth. Sign-up and login already work, with the JWT stored in cookies.',
     year: 2024,
     img: '/images/projects/mern-auth.webp',
     platform: 'web',
@@ -345,7 +345,7 @@ export const projects: Project[] = [
     id: 'melodify',
     name: 'Melodify',
     description:
-      'Music player in Flutter, pared back to the parts you touch: browse the library, queue a track, control playback.',
+      'A simple music player in Flutter. Browse your library, queue a track and control playback.',
     year: 2024,
     img: '/images/projects/melodify.webp',
     platform: 'mobile',
@@ -356,7 +356,7 @@ export const projects: Project[] = [
     id: 'resumeai',
     name: 'ResumeAI',
     description:
-      'Write, edit and share a resume with Gemini drafting the parts nobody enjoys writing. Every section stays editable by hand, and each resume gets its own link.',
+      'Write, edit and share a resume, with Gemini drafting the parts nobody enjoys writing. Each resume gets its own link.',
     year: 2024,
     img: '/images/projects/resume-ai.webp',
     platform: 'web',
@@ -370,7 +370,7 @@ export const projects: Project[] = [
     id: 'quanta-bank',
     name: 'Quanta Bank',
     description:
-      'Banking dashboard for viewing linked accounts, watching balances update in real time, and moving funds between them. Appwrite for data, Sentry for the crashes.',
+      'Banking dashboard for viewing linked accounts, watching balances update in real time and moving money between them.',
     year: 2024,
     img: '/images/projects/quanta-bank.webp',
     platform: 'web',
@@ -383,7 +383,7 @@ export const projects: Project[] = [
     id: 'quirklr',
     name: 'Quirklr',
     description:
-      'Threads-style social app: post, reply, join communities and keep a profile. Clerk handles identity, MongoDB holds the conversation.',
+      'Social app in the style of Threads. Post, reply, join communities and set up a profile.',
     year: 2024,
     img: '/images/projects/quirklr.webp',
     platform: 'web',
@@ -397,7 +397,7 @@ export const projects: Project[] = [
     id: 'nexara-cart',
     name: 'Nexara Cart',
     description:
-      'Full-stack storefront: a Flutter shopping app on a Node.js backend, with an admin panel for products, stock and orders.',
+      'Online store with a Flutter shopping app, a Node.js backend, and an admin panel for products, stock and orders.',
     year: 2024,
     img: '/images/projects/nexara-cart.webp',
     platform: 'mobile',
@@ -410,7 +410,7 @@ export const projects: Project[] = [
     id: 'lumi-weather',
     name: 'Lumi Weather',
     description:
-      'Weather app pared down to the one thing you open it for: the conditions right now, on a single screen.',
+      'A small weather app that shows the current conditions on a single screen.',
     year: 2024,
     img: '/images/projects/lumi-weather.webp',
     platform: 'mobile',
@@ -423,7 +423,7 @@ export const projects: Project[] = [
     id: 'tg-join-bot',
     name: 'TG Join Bot',
     description:
-      'Telegram bot that screens join requests by the device model a user reports, approving or rejecting them before they reach the group.',
+      'Telegram bot that approves or rejects group join requests based on the device model a user reports.',
     year: 2024,
     img: '/images/projects/tg-join-bot.webp',
     platform: 'other',
@@ -439,7 +439,7 @@ export const projects: Project[] = [
     id: 'uniride',
     name: 'UniRide',
     description:
-      'Campus transport app for students and drivers: bus schedules, route maps, live vehicle tracking, and a line of communication between the two.',
+      'Campus transport app for students and drivers, with bus schedules, route maps, live tracking and messaging.',
     year: 2024,
     img: '/images/projects/uniride.webp',
     platform: 'mobile',
@@ -450,7 +450,7 @@ export const projects: Project[] = [
     id: 'conversa',
     name: 'Conversa',
     description:
-      'Chat app with Gemini on the other end. Ask it something, keep the thread, all inside a native Android client.',
+      'Native Android app for chatting with Gemini. Ask it something and keep the conversation going.',
     year: 2024,
     img: '/images/projects/conversa.webp',
     platform: 'mobile',
@@ -461,7 +461,7 @@ export const projects: Project[] = [
     id: 'rushly',
     name: 'Rushly',
     description:
-      'Shopping app for Android: browse the catalogue, fill a cart, check out. Kotlin front end on Firebase.',
+      'Shopping app for Android where you browse the catalogue, fill a cart and check out.',
     year: 2024,
     img: '/images/projects/rushly.webp',
     platform: 'mobile',
@@ -472,7 +472,7 @@ export const projects: Project[] = [
     id: 'thunderdex',
     name: 'ThunderDex',
     description:
-      'Reference app for War Thunder players. Vehicle stats and game data, looked up without leaving for a wiki tab mid-match.',
+      'Reference app for War Thunder players. Look up vehicle stats and game data mid-match without opening a wiki tab.',
     year: 2024,
     img: '/images/projects/war-thunder-wiki.webp',
     platform: 'mobile',
@@ -488,7 +488,7 @@ export const projects: Project[] = [
     id: 'remilab',
     name: 'RemiLab',
     description:
-      "System preference manager for custom ROM developers, for wiring up and toggling settings the platform doesn't expose on its own.",
+      "System preference manager for custom ROM developers. It sets up and toggles settings the platform doesn't expose.",
     year: 2024,
     img: '/images/projects/remilab.webp',
     platform: 'mobile',
@@ -499,7 +499,7 @@ export const projects: Project[] = [
     id: 'sonix-spectrum',
     name: 'Sonix Spectrum',
     description:
-      'Kernel tuning tool for custom kernel developers: switch performance profiles and apply tweaks through shell scripts, without flashing anything.',
+      'Tuning tool for custom kernel developers. It switches performance profiles and applies tweaks with nothing to flash.',
     year: 2024,
     img: '/images/projects/sonix-spectrum.webp',
     platform: 'mobile',
@@ -512,7 +512,7 @@ export const projects: Project[] = [
     id: 'sheguard',
     name: 'SheGuard',
     description:
-      'Personal safety app for women. One press sends your location to the contacts you chose in advance and puts emergency services one tap away.',
+      'Personal safety app for women. One press sends your location to contacts you chose, and emergency services are one tap away.',
     year: 2023,
     img: '/images/projects/sheguard.webp',
     platform: 'mobile',
@@ -523,7 +523,7 @@ export const projects: Project[] = [
     id: 'musicplayer',
     name: 'MusicPlayer',
     description:
-      'Web music player that holds its layout from phone to desktop. Plain HTML, CSS and JavaScript, no framework.',
+      'Web music player for phones and desktops, written in plain HTML, CSS and JavaScript.',
     year: 2023,
     img: '/images/projects/music-player.webp',
     platform: 'web',
@@ -537,7 +537,7 @@ export const projects: Project[] = [
     id: 'quizmania',
     name: 'QuizMania',
     description:
-      'Quiz game in the browser: multiple-choice rounds, a running score, and a result at the end. HTML, CSS and JavaScript only.',
+      'Browser quiz game with multiple-choice rounds, a running score and a result at the end.',
     year: 2023,
     img: '/images/projects/quiz-mania.webp',
     platform: 'web',
@@ -551,7 +551,7 @@ export const projects: Project[] = [
     id: 'fras',
     name: 'FRAS',
     description:
-      'Attendance system that marks people present from a camera feed. Python and Flask, with an admin panel for enrolling faces and pulling records.',
+      'Attendance system that recognises faces from a camera feed and marks people present, with an admin panel for the records.',
     year: 2022,
     img: '/images/projects/fras.webp',
     platform: 'web',
@@ -562,7 +562,7 @@ export const projects: Project[] = [
     id: 'gadgets',
     name: 'Gadgets',
     description:
-      'Static product showcase page for gadgets. An early exercise in layout and CSS, kept here as it was built.',
+      "Static product page for gadgets. It was an early layout and CSS exercise, and I've left it as I built it.",
     year: 2022,
     img: '/images/projects/gadgets.webp',
     platform: 'web',
@@ -576,7 +576,7 @@ export const projects: Project[] = [
     id: 'another-theme',
     name: 'Another Theme',
     description:
-      'Substratum theme for Android, bundling several icon sets to restyle system UI and the apps around it.',
+      'Substratum theme for Android with several icon sets that restyle the system UI and other apps.',
     year: 2022,
     img: '/images/projects/another-theme.webp',
     platform: 'mobile',
@@ -604,7 +604,7 @@ export const projects: Project[] = [
     id: 'pink-bean',
     name: 'Pink Bean',
     description:
-      "Substratum theme that swaps Android's status bar notification icons for a custom set.",
+      "Substratum theme that replaces Android's status bar notification icons with a custom set.",
     year: 2022,
     img: '/images/projects/pink-bean.webp',
     platform: 'mobile',
@@ -618,7 +618,7 @@ export const projects: Project[] = [
     id: 'overlay-builder',
     name: 'Overlay Builder',
     description:
-      'GitHub Actions pipeline that compiles Android theme overlays on push, so building them stops being a manual shell session.',
+      "GitHub Actions pipeline that compiles Android theme overlays on every push, so you don't have to build them by hand.",
     year: 2021,
     img: '/images/projects/overlay-builder.webp',
     platform: 'mobile',
@@ -631,7 +631,7 @@ export const projects: Project[] = [
     id: 'to-do-list',
     name: 'To-Do List',
     description:
-      'To-do list with accounts behind it. PHP and MySQL, so the list outlives the browser tab it was written in.',
+      'To-do list with user accounts, so your list is still there after you close the tab.',
     year: 2021,
     img: '/images/projects/todo-list.webp',
     platform: 'web',
