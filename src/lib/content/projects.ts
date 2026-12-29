@@ -165,7 +165,7 @@ export const projects: Project[] = [
     img: '/images/projects/lammah.webp',
     platform: 'mobile',
     stack: ['Flutter', 'Dart', 'Rest API', 'Firebase'],
-    links: [{ kind: 'github', href: 'https://github.com/Mahmud0808/Lammah' }],
+    links: [],
   },
   {
     id: 'family-arbore',
@@ -176,9 +176,7 @@ export const projects: Project[] = [
     img: '/images/projects/family-arbore.webp',
     platform: 'mobile',
     stack: ['Flutter', 'Dart', 'Rest API', 'WebSocket'],
-    links: [
-      { kind: 'github', href: 'https://github.com/Mahmud0808/FamilyArbore' },
-    ],
+    links: [],
   },
   {
     id: 'mind-track',
@@ -189,9 +187,7 @@ export const projects: Project[] = [
     img: '/images/projects/mind-track.webp',
     platform: 'mobile',
     stack: ['Kotlin', 'MySQL'],
-    links: [
-      { kind: 'github', href: 'https://github.com/Mahmud0808/MindTrack' },
-    ],
+    links: [],
   },
   {
     id: 'led-display',
@@ -202,12 +198,7 @@ export const projects: Project[] = [
     img: '/images/projects/digital-signage.webp',
     platform: 'mobile',
     stack: ['Java', 'Rest API', 'OkHttp', 'JavaScript', 'Node.js'],
-    links: [
-      {
-        kind: 'github',
-        href: 'https://github.com/Mahmud0808/LEDDisplayController',
-      },
-    ],
+    links: [],
   },
   {
     id: 'careerpath-plus',
@@ -218,9 +209,7 @@ export const projects: Project[] = [
     img: '/images/projects/career-path-plus.webp',
     platform: 'mobile',
     stack: ['Java', 'Spring Boot', 'Firebase', 'Neon Tech', 'PostgreSQL'],
-    links: [
-      { kind: 'github', href: 'https://github.com/Mahmud0808/CareerPathPlus' },
-    ],
+    links: [],
   },
   {
     id: 'ryda',
@@ -493,7 +482,7 @@ export const projects: Project[] = [
     img: '/images/projects/remilab.webp',
     platform: 'mobile',
     stack: ['Java', 'Shell Script', 'Preference Manager'],
-    links: [{ kind: 'github', href: 'https://github.com/Mahmud0808/RemiLab' }],
+    links: [],
   },
   {
     id: 'sonix-spectrum',
@@ -504,9 +493,7 @@ export const projects: Project[] = [
     img: '/images/projects/sonix-spectrum.webp',
     platform: 'mobile',
     stack: ['Java', 'Shell Script', 'Kernel Manager'],
-    links: [
-      { kind: 'github', href: 'https://github.com/Mahmud0808/Sonix-Spectrum' },
-    ],
+    links: [],
   },
   {
     id: 'sheguard',
