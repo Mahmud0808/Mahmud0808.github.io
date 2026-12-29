@@ -928,6 +928,10 @@ section {
   position: relative;
 }
 
+.row-toggle {
+  display: none;
+}
+
 .more-toggle {
   justify-self: start;
 }
@@ -1137,6 +1141,41 @@ section {
   max-width: 36ch;
 }
 
+@media screen and (max-width: 51.99rem) {
+  .intro {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 1.5rem clamp(1rem, 4vw, 2.5rem);
+  }
+
+  .name,
+  .status,
+  .now,
+  .actions {
+    grid-column: 1 / -1;
+  }
+
+  .name {
+    margin-bottom: 0.5rem;
+  }
+
+  .intro-copy {
+    display: contents;
+  }
+
+  .lede {
+    font-size: clamp(1rem, 4.1vw, 1.375rem);
+    align-self: center;
+  }
+
+  .intro .portrait {
+    grid-area: 2 / 2;
+    align-self: center;
+    width: clamp(5.75rem, 28vw, 12rem);
+    padding: 0.4rem 0.4rem 1.4rem;
+    rotate: 2.5deg;
+  }
+}
+
 @media (min-width: 52rem) {
   .intro {
     grid-template-columns: minmax(0, 1fr) minmax(0, 18rem);
@@ -1221,6 +1260,96 @@ section {
   .dock .dock-name {
     display: none;
   }
+
+  .projects {
+    gap: 0.75rem;
+  }
+
+  .project {
+    grid-template-columns: 7rem minmax(0, 1fr);
+    gap: 0.25rem 0.875rem;
+    padding: 0.75rem;
+  }
+
+  .project > :not(.shot) {
+    grid-column: 2;
+    margin-inline: 0;
+  }
+
+  .project .shot {
+    grid-row: 1 / span 2;
+    align-self: start;
+    border-radius: var(--radius);
+  }
+
+  .project-head {
+    gap: 0.5rem;
+  }
+
+  .project h3 {
+    font-size: 1rem;
+  }
+
+  .project > p:not(.links) {
+    grid-row: 2;
+    font-size: 0.875rem;
+    line-height: 1.5rem;
+  }
+
+  .project:not(.open) > p:not(.links) {
+    max-height: 3rem;
+    overflow: hidden;
+  }
+
+  .project:not(.open) .stack,
+  .project .links:not(:has(a + a)) {
+    display: none;
+  }
+
+  .row-toggle {
+    position: relative;
+    z-index: 1;
+    display: block;
+    grid-row: 2;
+    align-self: end;
+    justify-self: end;
+    height: 1.5rem;
+    padding: 0 0 0 2.5rem;
+    border: 0;
+    background: linear-gradient(90deg, transparent, var(--paper-2) 2rem);
+    color: var(--accent);
+    font: inherit;
+    font-size: 0.875rem;
+    font-weight: 600;
+    line-height: 1.5rem;
+    cursor: pointer;
+  }
+
+  .row-toggle::before {
+    content: '';
+    position: absolute;
+    inset: -0.25rem -0.75rem -0.75rem 0;
+  }
+
+  .project.open {
+    row-gap: 0.75rem;
+  }
+
+  .project.open .shot {
+    grid-row: 1;
+  }
+
+  .project.open > :not(.shot, .project-head) {
+    grid-column: 1 / -1;
+  }
+
+  .open > .row-toggle {
+    grid-row: auto;
+    order: 1;
+    justify-self: start;
+    padding: 0;
+    background: none;
+  }
 }
 
 @media (max-width: 30rem) {
@@ -1271,6 +1400,12 @@ section {
 
   .intro > .portrait {
     animation-delay: 0.14s;
+  }
+}
+
+@media screen and (max-width: 51.99rem) and (prefers-reduced-motion: no-preference) {
+  .intro-copy > * {
+    animation: rise 0.7s var(--ease-out) 0.08s both;
   }
 }
 

@@ -1,6 +1,8 @@
+import { useId, useState } from 'react';
 import Image from 'next/image';
 
 import { LinkKind, Project } from '@/lib/types';
+import { withTransition } from '@/lib/utils/transition';
 
 import { ExternalIcon } from './Icons';
 
@@ -19,13 +21,15 @@ const ProjectCard = ({
   project: Project;
   hidden: boolean;
 }) => {
+  const [open, setOpen] = useState(false);
+  const id = useId();
   const primary = primaryOrder
     .map((kind) => project.links.find((link) => link.kind === kind))
     .find(Boolean);
 
   return (
     <li
-      className="project"
+      className={open ? 'project open' : 'project'}
       hidden={hidden}
       style={
         { viewTransitionName: `project-${project.id}` } as React.CSSProperties
@@ -37,7 +41,7 @@ const ProjectCard = ({
           alt={`Screenshot of ${project.name}`}
           width={700}
           height={400}
-          sizes="(min-width: 80rem) 384px, (min-width: 47rem) 50vw, 100vw"
+          sizes="(max-width: 40rem) 112px, (min-width: 80rem) 384px, (min-width: 47rem) 50vw, 100vw"
         />
       </div>
       <div className="project-head">
@@ -52,7 +56,17 @@ const ProjectCard = ({
         </h3>
         <span className="year">{project.year}</span>
       </div>
-      <p>{project.description}</p>
+      <p id={id}>{project.description}</p>
+      <button
+        type="button"
+        className="row-toggle"
+        aria-expanded={open}
+        aria-controls={id}
+        aria-label={`${open ? 'Less' : 'More'} about ${project.name}`}
+        onClick={() => withTransition(() => setOpen((value) => !value))}
+      >
+        {open ? 'Less' : 'More'}
+      </button>
       <ul className="stack" aria-label={`${project.name} tech stack`}>
         {project.stack.map((item) => (
           <li key={item}>{item}</li>
