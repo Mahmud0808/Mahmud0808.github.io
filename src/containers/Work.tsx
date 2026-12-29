@@ -1,3 +1,4 @@
+import { Suspense } from 'react';
 import Image from 'next/image';
 
 import { featuredProjects } from '@/lib/content/featured-projects';
@@ -82,7 +83,9 @@ const Work = () => {
           );
         })}
       </div>
-      <ProjectGallery projects={sortByYear(projects)} />
+      <Suspense>
+        <ProjectGallery projects={sortByYear(projects)} />
+      </Suspense>
     </section>
   );
 };
