@@ -5,6 +5,7 @@ const isAnalyze = process.env.ANALYZE === 'true';
 
 const nextConfig = {
   reactStrictMode: true,
+  allowedDevOrigins: ['192.168.0.*'],
   env: {
     BASE_PATH: process.env.BASE_PATH || '',
   },
