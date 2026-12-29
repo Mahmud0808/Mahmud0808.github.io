@@ -10,8 +10,22 @@ const run = async () => {
   font-family: 'Big Shoulders Inline';
   font-style: normal;
   font-weight: 800;
-  font-display: block;
+  font-display: swap;
   src: url(data:font/woff2;base64,${font.toString('base64')}) format('woff2');
+}
+
+@font-face {
+  font-family: 'Big Shoulders Fallback';
+  font-style: normal;
+  font-weight: 800;
+  src:
+    local('Arial Bold'), local('Arial-BoldMT'), local('Roboto Bold'),
+    local('Roboto-Bold'), local('Helvetica Bold'), local('Helvetica-Bold'),
+    local('Liberation Sans Bold');
+  size-adjust: 76%;
+  ascent-override: 130%;
+  descent-override: 28.5%;
+  line-gap-override: 0%;
 }
 `;
   await mkdir(OUTPUT_DIR, { recursive: true });

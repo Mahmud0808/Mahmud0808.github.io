@@ -15,7 +15,8 @@
   --img-dim: 0.9;
   --shadow: oklch(0% 0 0 / 0.6);
 
-  --display: 'Big Shoulders Inline', 'Arial Narrow', sans-serif;
+  --display:
+    'Big Shoulders Inline', 'Big Shoulders Fallback', 'Arial Narrow', sans-serif;
   --body: var(--font-body), system-ui, sans-serif;
   --sig: var(--font-signature), 'Segoe Script', cursive;
 
